@@ -60,6 +60,13 @@ src
 ### Course List
 <img width="1918" height="900" alt="course-list" src="https://github.com/user-attachments/assets/4e3588a3-9a5f-4227-bacd-815c4863f630" />
 
+## Security Features
+
+- User authentication using Spring Security
+- Password encryption using BCrypt
+- Session-based authentication
+- Protected routes and authorization
+
 ## Key Learnings
 
 - Spring Security Authentication
