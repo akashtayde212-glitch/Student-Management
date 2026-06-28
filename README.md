@@ -75,6 +75,36 @@ src
 - PostgreSQL Integration
 - CRUD Operations with Spring Boot
 
+## Installation & Setup
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/akashtayde212-glitch/Student-Management.git
+```
+
+### Configure Database
+
+Update the `application.properties` file with your PostgreSQL credentials.
+
+```properties
+spring.datasource.url=jdbc:postgresql://localhost:5432/student_db
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+```
+
+### Run the Application
+
+```bash
+mvn spring-boot:run
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:8080
+```
+
 ## Author
 
 **Akash Tayade**
